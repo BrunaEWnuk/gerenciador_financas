@@ -1,0 +1,27 @@
+name: gerenciador_financas
+description: Projeto de Gestor de Finanças Pessoais.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.18.1
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  geolocator: ^10.1.0
+  local_auth: ^2.1.6
+  google_maps_flutter: ^2.5.3
+  image_picker: ^1.0.7
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
